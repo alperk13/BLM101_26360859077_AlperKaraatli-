@@ -1,4 +1,4 @@
-# BLM101_26360859077_AlperKaraatli-
+# BLM101_26360859077_AlperKaraatli
 # Bilgisayar Mimarisi ve Bit Düzeyinde İşlemler (Bit Maskeleme Paneli)
 
 ## Öğrenci Bilgileri
