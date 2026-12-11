@@ -7,7 +7,7 @@
 - **Ders:** BLM101 - Bilgisayar Mühendisliğine Giriş
 
 ## Proje Konusu
-**3. Grup: Bilgisayar Mimarisi ve Bit Düzeyinde İşlemler (Bitwise & Masking)**  
+**Bilgisayar Mimarisi ve Bit Düzeyinde İşlemler (Bitwise & Masking)**  
 *Sanal Donanım Durum Paneli (Bit Maskeleme Konsolu)*
 
 Bu projede 8 farklı cihaz özelliğinin (`Guc`, `Wifi`, `Bluetooth`, `Kamera`, `Mikrofon`, `Ekran`, `Ucak Modu`, `Konum`) açık mı kapalı mı olduğunu 8 ayrı değişkende değil, **tek bir 8-bitlik tam sayı (`durum`)** içinde tutan bir konsol programı yazdım.
