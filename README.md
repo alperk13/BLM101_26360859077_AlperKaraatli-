@@ -14,17 +14,7 @@ Bu projede 8 farklı cihaz özelliğinin (`Guc`, `Wifi`, `Bluetooth`, `Kamera`, 
 
 Nasıl Kullanılır?
 
-Program ekstra bir kurulum veya harici kütüphane gerektirmez, standart Python 3 ile çalışır. src/donem-projesi.py dosyasını çalıştırdığınızda (python src/donem-projesi.py) tüm donanımlar 00000000 (kapalı) olarak başlar ve menü üzerinden bit işlemleri yapılır.
-
-Bit Konumu	  Menü No	  Donanım Özelliği
-Bit 7          	1	          Konum
-Bit 6	          2	          Uçak Modu
-Bit 5	          3	          Ekran
-Bit 4	          4	          Mikrofon
-Bit 3	          5	          Kamera
-Bit 2          	6	          Bluetooth
-Bit 1	          7          	Wi-Fi
-Bit 0          	8          	Güç
+Program ekstra bir kurulum veya harici kütüphane gerektirmez, standart Python 3 ile çalışır. src/donem-projesi.py dosyasını çalıştırdığınızda (python src/donem-projesi.py) tüm donanımlar 00000000 (kapalı) olarak başlar ve menü üzerinden 1–4 arası işlem seçilerek bit düzeyinde kontrol yapılır.
 
 ## Proje ve Algoritma Açıklaması
 Program açıldığında `durum = 0` (`00000000`) değerinden başlar, yani başta tüm donanımlar kapalıdır. `ozellikler` listesinde 0. sıradan 7. sıraya kadar 8 donanım tutulur.
