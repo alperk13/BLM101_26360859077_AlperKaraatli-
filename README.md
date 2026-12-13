@@ -26,8 +26,6 @@ Bit 2          	6	          Bluetooth
 Bit 1	          7          	Wi-Fi
 Bit 0          	8          	Güç
 
-Bunu yapıştırıp Commit changes yaptığında tertemiz görünecektir!
-
 ## Proje ve Algoritma Açıklaması
 Program açıldığında `durum = 0` (`00000000`) değerinden başlar, yani başta tüm donanımlar kapalıdır. `ozellikler` listesinde 0. sıradan 7. sıraya kadar 8 donanım tutulur.
 
