@@ -12,7 +12,7 @@
 
 Bu projede 8 farklı cihaz özelliğinin (`Guc`, `Wifi`, `Bluetooth`, `Kamera`, `Mikrofon`, `Ekran`, `Ucak Modu`, `Konum`) açık mı kapalı mı olduğunu 8 ayrı değişkende değil, **tek bir 8-bitlik tam sayı (`durum`)** içinde tutan bir konsol programı yazdım.
 
-Nasıl Kullanılır?
+##Nasıl Kullanılır?
 
 Program ekstra bir kurulum veya harici kütüphane gerektirmez, standart Python 3 ile çalışır. src/donem-projesi.py dosyasını çalıştırdığınızda (python src/donem-projesi.py) tüm donanımlar 00000000 (kapalı) olarak başlar ve menü üzerinden 1–4 arası işlem seçilerek bit düzeyinde kontrol yapılır.
 
