@@ -12,21 +12,21 @@
 
 Bu projede 8 farklı cihaz özelliğinin (`Guc`, `Wifi`, `Bluetooth`, `Kamera`, `Mikrofon`, `Ekran`, `Ucak Modu`, `Konum`) açık mı kapalı mı olduğunu 8 ayrı değişkende değil, **tek bir 8-bitlik tam sayı (`durum`)** içinde tutan bir konsol programı yazdım.
 
-## Kurulum ve Çalıştırma
-- **Gereksinim:** Bilgisayarınızda **Python 3** (3.8 veya üzeri) kurulu olması yeterlidir. Harici bir kütüphane yüklemeye gerek yoktur.
-- **Nasıl Çalıştırılır?**
-  1. Bu depoyu indirin (*Code → Download ZIP*) veya `src/donem-projesi.py` dosyasını bilgisayarınıza kaydedin.
-  2. Klasörü terminalde (veya VS Code'da) açın ve şu komutu çalıştırın:
-     ```bash
-     python src/donem-projesi.py
-     ```
-     *(VS Code kullanıyorsanız dosyayı açıp sağ üstteki **Run (▶)** tuşuna basarak da doğrudan çalıştırabilirsiniz.)*
-  3. Program açıldığında tüm donanımlar kapalı (`00000000`) başlar; ekrandaki menüden `1–4` arası işlem seçip `1–8` arası donanım numarası girerek kullanabilirsiniz (`0` ile çıkış yapılır).
+Nasıl Kullanılır?
 
-Terminalden çalıştırmak için:
-```bash
-python src/donem-projesi.py
-```
+Program ekstra bir kurulum veya harici kütüphane gerektirmez, standart Python 3 ile çalışır. src/donem-projesi.py dosyasını çalıştırdığınızda (python src/donem-projesi.py) tüm donanımlar 00000000 (kapalı) olarak başlar ve menü üzerinden bit işlemleri yapılır.
+
+Bit Konumu	  Menü No	  Donanım Özelliği
+Bit 7          	1	          Konum
+Bit 6	          2	          Uçak Modu
+Bit 5	          3	          Ekran
+Bit 4	          4	          Mikrofon
+Bit 3	          5	          Kamera
+Bit 2          	6	          Bluetooth
+Bit 1	          7          	Wi-Fi
+Bit 0          	8          	Güç
+
+Bunu yapıştırıp Commit changes yaptığında tertemiz görünecektir!
 
 ## Proje ve Algoritma Açıklaması
 Program açıldığında `durum = 0` (`00000000`) değerinden başlar, yani başta tüm donanımlar kapalıdır. `ozellikler` listesinde 0. sıradan 7. sıraya kadar 8 donanım tutulur.
